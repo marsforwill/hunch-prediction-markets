@@ -33,10 +33,13 @@ The whole product: the web app, Phantom and Solflare connect, the devnet wallet,
 ## Links
 
 - Repo: https://github.com/marsforwill/hunch-prediction-markets
+- Pitch video (unlisted, TheAIAuteur): https://www.youtube.com/watch?v=YA0J3f4LRMY
+- Technical video (unlisted, TheAIAuteur): https://www.youtube.com/watch?v=ZPTOmY_4XPA
 - pm-AMM docs: https://predict-pm-amm.dev
 - Program: https://solscan.io/account/GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y?cluster=devnet
 - Example market (SOL above $140): https://solscan.io/account/BY2NooUeYJxBmBAk4aXBEpq52g3tmuMJiVYuazbanVw4?cluster=devnet
-- Live demo URL: none. `npm run build` produces a static site, and a Pages workflow is in the repo, but GitHub Pages is still off. This environment cannot enable it: the Pages API returns 403 (`Resource not accessible by integration`), and the Actions deploy then fails with 404 until Pages is turned on in the repository settings. `npm run dev` trades real devnet state.
+- Devnet buy on "Will SOL close green on Dec 9?" (market `Cq9autvexrALMwk9L3UQsPD4P2zJYtbazSwrNvtLdznX`): Buy YES, 5.5 mUSDC ≈ 10.15 YES. https://solscan.io/tx/tFHY2FxjpUif8eTyuokP6U1UXXgX4pPvstkUwhZRwqtoL3rD5zW9zVJoiCvURmEQH7qZgZnhdSFYBLgj11BBuss?cluster=devnet
+- Expected Pages URL: https://marsforwill.github.io/hunch-prediction-markets/ . The owner has set GitHub Pages Source to GitHub Actions. This change is meant to trigger a deploy of the static site. As of 2026-12-05 20:28 Asia/Shanghai the URL returned GitHub Pages 404 ("Site not found"). `npm run dev` trades real devnet state.
 
 ## PREDICT Spark pm-AMM track
 
