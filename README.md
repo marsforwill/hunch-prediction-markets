@@ -57,6 +57,7 @@ The desk also lists liquid third-party pm-AMM markets (SOL, BTC, ETH, gold level
 Trades recorded while building this:
 
 - Buy 8 mUSDC of YES on the SOL $140 market, price 56.0% → 57.7%. Tx `2a469hg16EbzvpbeNByPKK1bPKyW9HHUhRmdSWyZqBpVisGh5rJ6PWgXE67bajovPeCdm54PWqutX6rmorsXmQVv`
+- Buy YES on "Will SOL close green on Dec 9?" (`Cq9autvexrALMwk9L3UQsPD4P2zJYtbazSwrNvtLdznX`), 5.5 mUSDC ≈ 10.15 YES. Tx `tFHY2FxjpUif8eTyuokP6U1UXXgX4pPvstkUwhZRwqtoL3rD5zW9zVJoiCvURmEQH7qZgZnhdSFYBLgj11BBuss`
 - Sell YES on the same market. Tx `2ofmUQitZPARwdfi4JAGzu5S8U2FxXpE3G4oNgP6Vds2H8sA3TbNFBNt8xsnM5bphbVGHUmQivnwAZXKydofj2d6`
 - Resolve the drill YES. Tx `2k2UL1TAPyDtBpe98gV46jcbMwXUckSrGXk9JKnCDbukKvBU4acC3DyWSjQBkFzrNuEUJw1RnQVrLT7R9PHSKNdH`
 - Claim winnings. Tx `3TET16QYKK5KNz2X1LKv1PYgYzC7SWgXgJLMzCRsEuassd69ybJbRr1WZXbB1fs1eSw8XdqJZ4s6jqjJCEwotR2U`
@@ -105,9 +106,20 @@ npm run preview
 
 All of Hunch: the web app, the wallet flow, quotes, the desk, market creation, and the devnet markets above. The pm-AMM program and SDK already existed. Hunch is the product on top of them. It is open source under the MIT license in this repo.
 
+## Videos
+
+Unlisted uploads on TheAIAuteur:
+
+- Pitch: https://www.youtube.com/watch?v=YA0J3f4LRMY
+- Technical: https://www.youtube.com/watch?v=ZPTOmY_4XPA
+
 ## Live demo
 
-There is no hosted URL yet. `npm run build` produces a static `dist/`. The repository includes a GitHub Pages workflow, but Pages is not enabled, so there is nothing to open in a browser. The chain side is already on public devnet, so a local `npm run dev` is a real trade, not a simulation.
+Expected URL: https://marsforwill.github.io/hunch-prediction-markets/
+
+The owner has set GitHub Pages Source to GitHub Actions. A push to `main` runs `.github/workflows/pages.yml` and is meant to deploy the static build. As of 2026-12-05 20:28 Asia/Shanghai that URL returned GitHub Pages 404 ("Site not found").
+
+`npm run build` produces a static `dist/`. Until a deploy is verified, use `npm run dev`. The chain side is already on public devnet, so a local session is a real trade, not a simulation.
 
 ## Known limits
 
