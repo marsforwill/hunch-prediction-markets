@@ -107,7 +107,7 @@ All of Hunch: the web app, the wallet flow, quotes, the desk, market creation, a
 
 ## Live demo
 
-There is no separate hosted URL. This environment cannot attach the repo to Vercel, and the hackathon brief says not to mirror it to GitHub just to make that work. `npm run build` produces a static `dist/` that any static host can serve. The chain side is already on public devnet, so a local `npm run dev` is a real trade, not a simulation.
+There is no hosted URL yet. `npm run build` produces a static `dist/`. The repository includes a GitHub Pages workflow, but Pages is not enabled, so there is nothing to open in a browser. The chain side is already on public devnet, so a local `npm run dev` is a real trade, not a simulation.
 
 ## Known limits
 
