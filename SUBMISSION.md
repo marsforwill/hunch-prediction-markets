@@ -36,7 +36,7 @@ The whole product: the web app, Phantom and Solflare connect, the devnet wallet,
 - pm-AMM docs: https://predict-pm-amm.dev
 - Program: https://solscan.io/account/GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y?cluster=devnet
 - Example market (SOL above $140): https://solscan.io/account/BY2NooUeYJxBmBAk4aXBEpq52g3tmuMJiVYuazbanVw4?cluster=devnet
-- Live demo URL: none. Hosting from this environment needs an account this repo does not have, and the repo was not mirrored to GitHub. `npm run dev` trades real devnet state.
+- Live demo URL: none. `npm run build` produces a static site, and a Pages workflow is in the repo, but GitHub Pages is still off. This environment cannot enable it: the Pages API returns 403 (`Resource not accessible by integration`), and the Actions deploy then fails with 404 until Pages is turned on in the repository settings. `npm run dev` trades real devnet state.
 
 ## PREDICT Spark pm-AMM track
 
