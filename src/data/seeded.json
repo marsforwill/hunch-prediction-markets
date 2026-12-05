@@ -1,0 +1,212 @@
+{
+  "cluster": "devnet",
+  "rpc": "https://api.devnet.solana.com",
+  "programId": "GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y",
+  "collateralMint": "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ",
+  "authority": "J89mBLbhPgBuwGXMRUFSnREYSz5sXgXsd1DEQ8afEpDP",
+  "seededAt": "2026-12-05T09:36:02.977Z",
+  "source": "hunch-and-live",
+  "markets": [
+    {
+      "key": "sol-green",
+      "pda": "Cq9autvexrALMwk9L3UQsPD4P2zJYtbazSwrNvtLdznX",
+      "marketId": 87505376720993,
+      "name": "Will SOL close green on Dec 9?",
+      "category": "Crypto",
+      "blurb": "The soonest desk market. Still open past the submission deadline.",
+      "endTs": 1796857199,
+      "signature": "221vDL7oWNn1Pn1bfW3WKi6SZPAjDQuADyy1XQAFN54pe634PrAbrvZvjRdak6j3cXaRFUr2AA93JqPgC6q4rMRs",
+      "lifecycle": false,
+      "openingPrice": 0.5199999999999891
+    },
+    {
+      "key": "submissions",
+      "pda": "AUyJ5wfJnDFFTDiHye35G85PVHFrZp525Ek17pPVicVW",
+      "marketId": 30637590286550,
+      "name": "Will this hackathon pass 250 submissions?",
+      "category": "Solana",
+      "blurb": "Counted from the public hackathon page. Left open through judging week so a reviewer can still trade it.",
+      "endTs": 1797109199,
+      "signature": "467kXXfEJLoF9e24HKdken9sqZ3Pt6KbRC8jNH1DDmxfnY59ziMTA6TsBEFy3cAwDd7YtNp1SjrmT5hy2hyJS2Bc",
+      "lifecycle": false,
+      "openingPrice": 0.6199999999999934
+    },
+    {
+      "key": "client-headline",
+      "pda": "14ftnex6fUfxgL5ureyKioHwoyCEY6Z2nwP3b8tVUjUd",
+      "marketId": 184776803439091,
+      "name": "Will a Solana client headline drop this week?",
+      "category": "Tech",
+      "blurb": "Firedancer, Agave, or another client release that actually ships. Seeded as the underdog.",
+      "endTs": 1797184799,
+      "signature": "PgLaxf764ZwvRCWjnEKGmorAwHf2b7hm9gVMERK5aZPFDh7Rhh57qGbMMkF7VEnfxnnHvxCZ5xTHhFeAV5WChNT",
+      "lifecycle": false,
+      "openingPrice": 0.38000000000000805
+    },
+    {
+      "key": "btc-90k",
+      "pda": "9cEnKx6FYNBC1GzS72U8vRravb651uY7DfhvDNxawtBm",
+      "marketId": 263190933100393,
+      "name": "Will BTC hold above $90k through Dec 15?",
+      "category": "Crypto",
+      "blurb": "A one-week hold, not a year-out macro bet. YES redeems only if the level is still intact at the clock.",
+      "endTs": 1797357599,
+      "signature": "4ZTo4SF8gHJReKpyUxjmXbRL4R9yZyGSKC4im4WNs9pzJyUsDS3SVX1SmRaHC83MwZRhtyJuUgjqXPqhvHeBrotL",
+      "lifecycle": false,
+      "openingPrice": 0.6399999999999938
+    },
+    {
+      "key": "sol-140",
+      "pda": "BY2NooUeYJxBmBAk4aXBEpq52g3tmuMJiVYuazbanVw4",
+      "marketId": 91446499851933,
+      "name": "Will SOL trade above $140 before Dec 16?",
+      "category": "Crypto",
+      "blurb": "A mid-December SOL level. The pool opens a little above even, and anyone can take the other side.",
+      "endTs": 1797443999,
+      "signature": "4jxstnRxNeecpFPVn41XLNmEM9zUGG15NYBNWs4ue2Qn1fWmS5UcBuhDDBohGLj6pipdcsZq3cfUNJc541dGZASn",
+      "lifecycle": false,
+      "openingPrice": 0.5599999999999903
+    },
+    {
+      "key": "jup-volume",
+      "pda": "HWT3WpB9inURG61qkH5xCwAn9Hus6oSMPnt848zNkL1B",
+      "marketId": 15389849710974,
+      "name": "Will JUP set a daily volume high by Dec 17?",
+      "category": "Solana",
+      "blurb": "A short read on Solana's main swap venue. The pm-AMM price is the whole quote.",
+      "endTs": 1797530399,
+      "signature": "5FeD3bD4JJkmcvaJqGSNStHi9qnBZcRPr7mH95WRpbKKv3VYGtXprhG8Ayy4D4MipWgD3XVqmY6RdhPJhH1LnAGf",
+      "lifecycle": false,
+      "openingPrice": 0.4700000000000098
+    },
+    {
+      "key": "settlement-drill",
+      "pda": "2LfPE2JnsLLHfWXktKG9skmmGjt7eSyutSUr6oox9j1J",
+      "marketId": 108804844749979,
+      "name": "Settlement drill: resolves YES",
+      "category": "Demo",
+      "blurb": "A five-minute market used to prove resolve and claim on devnet. It may already be settled YES.",
+      "endTs": 1796463655,
+      "signature": "Xam38enM1x9eJzMA8UBT5x9JnymnzmZRdwR7v8awDte5yeGFyGw6co7jWRuPySkvQjxxrLa9C9WLZJyeCkCJsea",
+      "lifecycle": true,
+      "openingPrice": 0.5000000010000096
+    },
+    {
+      "key": "btc-0",
+      "pda": "3iERPePnzsvvTsGGQ1vmnCswzupuYZpqytUKB2HuF9qA",
+      "marketId": "20012094727277",
+      "name": "BTC > $44,100 on Dec 5 16:00 UTC · 12h",
+      "category": "Crypto",
+      "blurb": "Will BTC clear this level before the clock? The price is the pool.",
+      "endTs": 1796486400,
+      "lifecycle": false
+    },
+    {
+      "key": "eth-2",
+      "pda": "6w3idEsPD2CC8AoYi7LRBxDmvsWfpzYSsk4kGxDn1nec",
+      "marketId": "139303023923048",
+      "name": "ETH > $1,390 on Dec 5 16:00 UTC · 12h",
+      "category": "Crypto",
+      "blurb": "Will ETH clear this level before the clock? The price is the pool.",
+      "endTs": 1796486400,
+      "lifecycle": false
+    },
+    {
+      "key": "sol-4",
+      "pda": "Du8FYZUDjzs9uYNx4sfW4FcbLJTFMFjFHwp3G3Xq99e5",
+      "marketId": "180020253700531",
+      "name": "SOL > $67 on Dec 9 20:00 UTC",
+      "category": "Crypto",
+      "blurb": "Will SOL clear this level before the clock? The price is the pool.",
+      "endTs": 1796846399,
+      "lifecycle": false
+    },
+    {
+      "key": "btc-5",
+      "pda": "8UrGyFkjE9hRLBPm2eAytpmQktmh5LZtFQXxfv6cjnya",
+      "marketId": "147797441151374",
+      "name": "BTC > $50,500 on Dec 10 20:00 UTC",
+      "category": "Crypto",
+      "blurb": "Will BTC clear this level before the clock? The price is the pool.",
+      "endTs": 1796932799,
+      "lifecycle": false
+    },
+    {
+      "key": "sol-6",
+      "pda": "HsHgLoACmzGacRpY3KrZoWGeYrqUGNjB8kiWZGveKty9",
+      "marketId": "247224007284087",
+      "name": "SOL ≥ $54.5 at 2026-12-12",
+      "category": "Crypto",
+      "blurb": "Will SOL clear this level before the clock? The price is the pool.",
+      "endTs": 1797052170,
+      "lifecycle": false
+    },
+    {
+      "key": "sol-7",
+      "pda": "7AdFzEqPCuGn8BzqEX4aCwLzbsoY11wgte9y7Tjre8vd",
+      "marketId": "116820068068094",
+      "name": "SOL > $67 on Dec 14 20:00 UTC",
+      "category": "Crypto",
+      "blurb": "Will SOL clear this level before the clock? The price is the pool.",
+      "endTs": 1797278399,
+      "lifecycle": false
+    },
+    {
+      "key": "gold-8",
+      "pda": "Earj3ksEXidnoehR3mNQwXGpUfCgJdanZznt3uhJHjJ8",
+      "marketId": "1140654166241",
+      "name": "Gold > $3,650 on Dec 14 20:00 UTC",
+      "category": "Macro",
+      "blurb": "A short-horizon gold level, priced by the pm-AMM. YES redeems 1 mUSDC if the level is met.",
+      "endTs": 1797278399,
+      "lifecycle": false
+    },
+    {
+      "key": "sol-9",
+      "pda": "CjPCCitFdHEWjf7Brw1CJff97GB2iUQDEQMxui4tj7aa",
+      "marketId": "139944232995104",
+      "name": "SOL ≥ $52 at 2026-12-17",
+      "category": "Crypto",
+      "blurb": "Will SOL clear this level before the clock? The price is the pool.",
+      "endTs": 1797465599,
+      "lifecycle": false
+    },
+    {
+      "key": "btc-10",
+      "pda": "5rLRmseuxS1Y8KcDBbJR77ogjJhLWin9C7i36xye2Giy",
+      "marketId": "56830732391272",
+      "name": "BTC > $50,500 on Dec 17 20:00 UTC",
+      "category": "Crypto",
+      "blurb": "Will BTC clear this level before the clock? The price is the pool.",
+      "endTs": 1797537599,
+      "lifecycle": false
+    },
+    {
+      "key": "sol-11",
+      "pda": "BeXu9LQMbwc7SrVfAJNZzdGsfRD3WeSzs6v4nVD5NhwE",
+      "marketId": "166779736393754",
+      "name": "SOL > $67 on Dec 17 20:00 UTC",
+      "category": "Crypto",
+      "blurb": "Will SOL clear this level before the clock? The price is the pool.",
+      "endTs": 1797537599,
+      "lifecycle": false
+    }
+  ],
+  "proof": {
+    "marketPda": "BY2NooUeYJxBmBAk4aXBEpq52g3tmuMJiVYuazbanVw4",
+    "buySignature": "2a469hg16EbzvpbeNByPKK1bPKyW9HHUhRmdSWyZqBpVisGh5rJ6PWgXE67bajovPeCdm54PWqutX6rmorsXmQVv",
+    "sellSignature": "2ofmUQitZPARwdfi4JAGzu5S8U2FxXpE3G4oNgP6Vds2H8sA3TbNFBNt8xsnM5bphbVGHUmQivnwAZXKydofj2d6",
+    "usdcIn": 8,
+    "priceBefore": 0.5599999999999903,
+    "priceAfterBuy": 0.5773003060398332,
+    "priceAfterSell": null,
+    "note": "Buy of 8 mUSDC of YES moved the price from 56.0% to 57.7%. Later YES sells on the same market also landed."
+  },
+  "settlement": {
+    "marketPda": "2LfPE2JnsLLHfWXktKG9skmmGjt7eSyutSUr6oox9j1J",
+    "buySignature": "P3HWHvcy11JY2zmuLmfrk4SUaGesjS5yaQMyQUc9nzGhx2DGuuZkq1YzzpP1tJZyV6Rsmk5LwhE6vVaEnawHzN8",
+    "winningSide": "yes",
+    "resolveSignature": "2k2UL1TAPyDtBpe98gV46jcbMwXUckSrGXk9JKnCDbukKvBU4acC3DyWSjQBkFzrNuEUJw1RnQVrLT7R9PHSKNdH",
+    "claimSignature": "3TET16QYKK5KNz2X1LKv1PYgYzC7SWgXgJLMzCRsEuassd69ybJbRr1WZXbB1fs1eSw8XdqJZ4s6jqjJCEwotR2U"
+  }
+}
